@@ -49,6 +49,7 @@ a{
 }
 a:hover{
     background-color: #8233E8;
+    font-size: 50PX;
 }
 section img{
     display: block;
